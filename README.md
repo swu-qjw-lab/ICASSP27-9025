@@ -17,7 +17,6 @@
 |R4 Q1|MEMORY-LEGACY / MEMORY-SUPPLEMENTARY: skill-memory increment and architecture without memory|[Summary](experiments/skill_memory/summary.csv), [paired](experiments/skill_memory/paired.csv)|[Skill memory](experiments/skill_memory/README.md)|
 |R4 Q2|Dataset sizes and limits of generalization|[Dataset populations and splits](data/datasets.csv)|[Dataset notes](data/README.md)|
 
-R3's overlapping concerns are covered by the common questions. Experiments specific only to R1 were outside the requested additional-experiment scope.
 
 ## Shared files
 
