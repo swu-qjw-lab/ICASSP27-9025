@@ -1,0 +1,4 @@
+﻿dataset,students,retained_submissions,chunks,targets,students_over_200,pct_students_over_200,median_length,p95_length,max_length,internal_boundaries,boundaries_within_episode,targets_omitted_by_internal_reset,max_continuous_history
+aizu_java,86,22235,147,22087,34,39.53488372093023,162.5,771.5,1518,62,36,62,199
+bepkt,84,13322,126,13196,21,25.0,53.0,600.9499999999996,833,42,26,42,199
+csedm_s19,66,10789,85,10704,19,28.78787878787879,148.5,311.0,349,19,14,19,199

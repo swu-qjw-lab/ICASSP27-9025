@@ -1,0 +1,12 @@
+﻿method,inputs,encoder_or_adaptation,prediction_timing
+DKT / AKT / simpleKT,problem/concept IDs; historical correctness; next problem,No direct code or problem-text encoder,pre_submission
+UKT,problem/concept mapping; historical correctness; target static information,No direct code input,pre_submission
+DKT-P,pretrained program-tree representations and interaction history,Program encoder differs from frozen GraphCodeBERT,pre_submission
+Code-DKT,AST paths; problem; historical correctness,Separate path vocabulary and encoder,pre_submission
+PST,CIG/CTG graph vectors; problem IDs; historical feedback,Separately pretrained graph encoder; next-submission target adaptation,pre_submission
+SPKT_TABLE2_REPRODUCTION,code; skills; problems; historical feedback; proximity; attempts/time; target code/proximity/timestamp,Our SPKT reproduction in Table 2,target_code_visible
+SPKT_STRICT_NEXT,same history and static target attributes; no target code/proximity/time,Frozen recipe; strict-history branches and last-observed query time,pre_submission
+IICE-PKT,CodeBERT with interaction fusion; problem/difficulty representations; historical responses,Separately trained fusion and graph/problem components,pre_submission
+HDS-PKT,frozen code/problem CLS; structural statistics; diagnostic feedback; skills; historical correctness,GraphCodeBERT raw-text path without explicit data-flow graph; ID fallback for missing text,pre_submission
+LGS_CAUSAL_ADAPTED,shared code cache; problem IDs; required causal graph/grammar channels; historical response,Proxy grammar inputs and causal normalization; not identical to all HDS channels,pre_submission
+Full / Matched Single / Head-only-Q,same HDS caches and input projections; same prediction and memory interfaces,"Controls for state organization and initialization, not universal encoder matching",pre_submission

@@ -1,0 +1,10 @@
+﻿protocol_id,variant,training_changed,training_sequence_length,inference_reset_interval,first_cut_after_submissions,state_carried_across_200_boundary,tbptt_observations,evaluation_scope,note
+U_RESET_INFERENCE,reset100,False,200,100,100,False,not_applicable_inference_only,common_targets,Existing frozen weights; reset alignment includes first cut; no retraining
+U_RESET_INFERENCE,reset200,False,200,200,200,False,not_applicable_inference_only,common_targets,Existing frozen weights; reset alignment includes first cut; no retraining
+U_RESET_INFERENCE,reset400,False,200,400,400,True,not_applicable_inference_only,common_targets,Existing frozen weights; reset alignment includes first cut; no retraining
+U_RESET_INFERENCE,offset100_reset200,False,200,200,100,False,not_applicable_inference_only,common_targets,Existing frozen weights; reset alignment includes first cut; no retraining
+U_RESET_INFERENCE,continuous_student,False,200,never,none,True,not_applicable_inference_only,common_targets,Existing frozen weights; reset alignment includes first cut; no retraining
+U_RESET_RETRAIN,reset100,True,full_student_stream_in_200_observation_windows,100,100,False,200,common_targets,32 students/batch; max 100 epochs; patience 15; reset schedule distinct from gradient detachment
+U_RESET_RETRAIN,reset200,True,full_student_stream_in_200_observation_windows,200,200,False,200,common_targets,32 students/batch; max 100 epochs; patience 15; reset schedule distinct from gradient detachment
+U_RESET_RETRAIN,reset400,True,full_student_stream_in_200_observation_windows,400,400,True,200,common_targets,32 students/batch; max 100 epochs; patience 15; reset schedule distinct from gradient detachment
+U_RESET_RETRAIN,carry200,True,full_student_stream_in_200_observation_windows,never,never,True,200,common_targets,32 students/batch; max 100 epochs; patience 15; reset schedule distinct from gradient detachment

@@ -1,0 +1,10 @@
+﻿dataset,canonical_students,canonical_questions,canonical_submissions,scope,targets,target_pct,students,positives,positive_pct,single_submission_fragment_pct,p95_fragment_length,scope_note
+aizu_java,427,1779,106171,ALL,22087,100.0,86,9412,42.61330194231901,53.9600132552745,7.0,formal seen-problem test; within/transition defined inside max200 chunks
+aizu_java,427,1779,106171,WITHIN_PROBLEM,13181,59.677638429845615,86,4491,34.07176997192929,53.9600132552745,7.0,formal seen-problem test; within/transition defined inside max200 chunks
+aizu_java,427,1779,106171,PROBLEM_TRANSITION,8906,40.32236157015439,86,4921,55.25488434763081,53.9600132552745,7.0,formal seen-problem test; within/transition defined inside max200 chunks
+bepkt,419,530,68646,ALL,13196,100.0,84,4124,31.25189451348894,48.92729439809297,8.0,formal seen-problem test; within/transition defined inside max200 chunks
+bepkt,419,530,68646,WITHIN_PROBLEM,8288,62.80691118520764,84,2153,25.977316602316602,48.92729439809297,8.0,formal seen-problem test; within/transition defined inside max200 chunks
+bepkt,419,530,68646,PROBLEM_TRANSITION,4908,37.19308881479236,83,1971,40.15892420537897,48.92729439809297,8.0,formal seen-problem test; within/transition defined inside max200 chunks
+csedm_s19,329,50,57670,ALL,10704,100.0,66,2554,23.860239162929748,41.958517511050665,12.0,formal seen-problem test; within/transition defined inside max200 chunks
+csedm_s19,329,50,57670,WITHIN_PROBLEM,7848,73.31838565022422,66,1392,17.737003058103976,41.958517511050665,12.0,formal seen-problem test; within/transition defined inside max200 chunks
+csedm_s19,329,50,57670,PROBLEM_TRANSITION,2856,26.681614349775785,66,1162,40.68627450980392,41.958517511050665,12.0,formal seen-problem test; within/transition defined inside max200 chunks

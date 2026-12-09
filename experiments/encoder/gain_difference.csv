@@ -1,0 +1,10 @@
+﻿dataset,comparison,scope,seeds,mean_delta_pp,ci_low_pp,ci_high_pp,joint_student_seed_bootstrap,valid_reps,positive_seed_pairs,exact_signflip_p,paired_t_p,intervals,test_students
+bepkt,difference_of_architecture_gains,ALL,5,2.0512454946054914,-0.20322826092385143,5.119068330369215,2000,2000,3,0.375,0.254347272325595,unadjusted_exploratory,84
+bepkt,difference_of_architecture_gains,WITHIN_PROBLEM,5,1.84459583507935,-0.6089782137426549,5.220540369653441,2000,2000,3,0.4375,0.32677014121771836,unadjusted_exploratory,84
+bepkt,difference_of_architecture_gains,PROBLEM_TRANSITION,5,2.9457418575473038,-0.22819584735684395,6.893098903000856,2000,2000,3,0.3125,0.21521702539441503,unadjusted_exploratory,83
+aizu_java,difference_of_architecture_gains,ALL,5,-0.1325881350007596,-0.4195342077604157,0.18431794116215938,2000,2000,1,0.3125,0.23016487755245876,unadjusted_exploratory,86
+aizu_java,difference_of_architecture_gains,WITHIN_PROBLEM,5,-0.32237419475186657,-0.7328833798275906,0.16046629287817404,2000,2000,2,0.25,0.10954438170755436,unadjusted_exploratory,86
+aizu_java,difference_of_architecture_gains,PROBLEM_TRANSITION,5,0.21840946426563201,-0.4272626993690239,0.830574470921746,2000,2000,4,0.3125,0.39046754059624617,unadjusted_exploratory,86
+csedm_s19,difference_of_architecture_gains,ALL,5,3.2574578070727527,-0.20532650385871304,7.114396367243873,2000,2000,3,0.375,0.20221328603626657,unadjusted_exploratory,66
+csedm_s19,difference_of_architecture_gains,WITHIN_PROBLEM,5,3.8611703093620435,0.10676964471613494,8.245883411460209,2000,2000,4,0.1875,0.1516724008943449,unadjusted_exploratory,66
+csedm_s19,difference_of_architecture_gains,PROBLEM_TRANSITION,5,4.561314917284243,-0.6508636923638552,10.998820676301216,2000,2000,2,0.5,0.24892729919773762,unadjusted_exploratory,66

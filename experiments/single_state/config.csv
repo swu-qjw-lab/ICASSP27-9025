@@ -1,0 +1,7 @@
+﻿dataset,variant,learning_rate,batch_size,dropout,optimizer,weight_decay,max_epochs,patience_epochs,checkpoint_selection,frozen_code_encoder,downstream_trainable_parameters,parameter_delta_vs_full,problem_representation_dim,submission_representation_dim,recurrent_width,skill_memory_retained,control_description
+aizu_java,FULL,0.001,64,0.3,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2920578,0,256,576,256,True,Original dual-state design
+aizu_java,MATCHED_SINGLE,0.001,64,0.3,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2921061,483,256,576,404,True,One persistent GRU; width 404 and projection 404->256; same inputs/head/memory
+bepkt,FULL,0.005,32,0.5,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2621314,0,256,576,256,True,Original dual-state design
+bepkt,MATCHED_SINGLE,0.005,32,0.5,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2621797,483,256,576,404,True,One persistent GRU; width 404 and projection 404->256; same inputs/head/memory
+csedm_s19,FULL,0.005,64,0.3,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2473154,0,256,576,256,True,Original dual-state design
+csedm_s19,MATCHED_SINGLE,0.005,64,0.3,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2473637,483,256,576,404,True,One persistent GRU; width 404 and projection 404->256; same inputs/head/memory

@@ -1,0 +1,7 @@
+﻿dataset,variant,learning_rate,batch_size,dropout,optimizer,weight_decay,max_epochs,patience_epochs,checkpoint_selection,frozen_code_encoder,downstream_trainable_parameters,parameter_delta_vs_full,problem_representation_dim,submission_representation_dim,recurrent_width,skill_memory_retained,control_description
+aizu_java,FULL,0.001,64,0.3,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2920578,0,256,576,256,True,Original dual-state design
+aizu_java,HEAD_ONLY_Q,0.001,64,0.3,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2855042,-65536,256,576,256,True,Remove next problem from initialization; keep next problem in prediction and memory readout
+bepkt,FULL,0.005,32,0.5,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2621314,0,256,576,256,True,Original dual-state design
+bepkt,HEAD_ONLY_Q,0.005,32,0.5,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2555778,-65536,256,576,256,True,Remove next problem from initialization; keep next problem in prediction and memory readout
+csedm_s19,FULL,0.005,64,0.3,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2473154,0,256,576,256,True,Original dual-state design
+csedm_s19,HEAD_ONLY_Q,0.005,64,0.3,Adam,0.0001,200,20,validation_AUC,GraphCodeBERT,2407618,-65536,256,576,256,True,Remove next problem from initialization; keep next problem in prediction and memory readout
