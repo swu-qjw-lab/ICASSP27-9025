@@ -1,0 +1,4 @@
+comparison,dataset,scope,model_a,model_b,auc_a_pct,auc_b_pct,delta_auc_pp,ci95_low_pp,ci95_high_pp,p_raw,p_holm,seed_pairs,targets
+Next-problem input to initialization,Aizu Java,Overall,Prediction head and initialization,Prediction head only,76.20,76.07,+0.14,-0.03,0.29,0.0412,0.082,5,22087
+Next-problem input to initialization,BePKT,Overall,Prediction head and initialization,Prediction head only,74.70,74.36,+0.34,0.07,0.58,0.00574,0.017,5,13196
+Next-problem input to initialization,CSEDM S19,Overall,Prediction head and initialization,Prediction head only,80.60,80.63,-0.02,-0.24,0.19,0.6580,0.658,5,10704
