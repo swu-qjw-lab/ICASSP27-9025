@@ -1,9 +1,0 @@
-# External baselines on first submissions after a switch — R2 Q2
-
-`EXTERNAL / U_EXTERNAL` recomputes all baseline scores on the same formal problem-transition targets: 8,906 Java targets, 4,908 BePKT targets and 2,856 S19 targets. Five paired seeds are retained. Problem switches are defined by consecutive observed problem IDs, including returns to an earlier problem.
-
-[summary.csv](summary.csv) gives the model AUCs, [metrics.csv](metrics.csv) gives individual seeds, and [paired.csv](paired.csv) gives HDS−baseline differences and joint student/seed CIs. The original Holm family has 36 AUC comparisons: three datasets × 12 comparison conditions. It includes our Table 2 SPKT reproduction (`SPKT_TABLE2_REPRODUCTION`), which had access to the target submission's code, proximity metric and timestamp.
-
-The corrected pre-submission SPKT comparison is **SPKT-PRE / U_SPKT_PRE / PROBLEM_TRANSITION**, linked by [referenced_results.csv](referenced_results.csv) to [SPKT summary](../spkt/summary.csv) and [SPKT paired statistics](../spkt/paired.csv). Its six-test Holm family is defined in the SPKT experiment and is not silently folded into the 36-test external family. All three fixed-HDS transition bootstrap intervals are positive, whereas the paired t-test after Holm correction is not below 0.05 for Java or BePKT. These tests address different uncertainty and both are reported.
-
-PST is adapted to next-submission prediction as specified in the [shared protocol](../../protocol.md#pst-adaptation-common-q8). Coda here is the public module on frozen HDS, not the later full-component reconstruction. The later native LGS and Coda experiments use different populations and do not belong in this transition table. These results support a scenario-specific comparison, not universal superiority across all baselines or input representations.

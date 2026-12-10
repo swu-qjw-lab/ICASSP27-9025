@@ -1,7 +1,0 @@
-﻿dataset,variant,protocol_id,target_source_code_visible,target_proximity_metric_visible,target_label_visible,target_timestamp_visible,historical_inputs_retained,next_problem_static_information_visible,learning_rate,batch_size,dropout,weight_decay,max_epochs,patience_epochs,new_hyperparameter_search,note
-aizu_java,SPKT_TABLE2_REPRODUCTION,U_HIST_TABLE2,True,True,False,True,True,True,0.001,128,0.2,1e-05,200,20,False,Target-submission code/proximity/timestamp in our Table 2 reproduction
-aizu_java,SPKT_STRICT_NEXT,U_SPKT_PRE,False,False,False,False,True,True,0.001,128,0.2,1e-05,200,20,False,Last observed submission supplies PKR query time; strict-history code/proximity branches; no target attempt count
-bepkt,SPKT_TABLE2_REPRODUCTION,U_HIST_TABLE2,True,True,False,True,True,True,0.001,32,0.2,1e-05,200,20,False,Target-submission code/proximity/timestamp in our Table 2 reproduction
-bepkt,SPKT_STRICT_NEXT,U_SPKT_PRE,False,False,False,False,True,True,0.001,32,0.2,1e-05,200,20,False,Last observed submission supplies PKR query time; strict-history code/proximity branches; no target attempt count
-csedm_s19,SPKT_TABLE2_REPRODUCTION,U_HIST_TABLE2,True,True,False,True,True,True,0.001,128,0.2,1e-05,200,20,False,Target-submission code/proximity/timestamp in our Table 2 reproduction
-csedm_s19,SPKT_STRICT_NEXT,U_SPKT_PRE,False,False,False,False,True,True,0.001,128,0.2,1e-05,200,20,False,Last observed submission supplies PKR query time; strict-history code/proximity branches; no target attempt count

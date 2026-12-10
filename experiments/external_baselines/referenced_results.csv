@@ -1,4 +1,0 @@
-﻿experiment_id,protocol_id,dataset,scope,variant_a,variant_b,summary,paired
-SPKT-PRE,U_SPKT_PRE,aizu_java,PROBLEM_TRANSITION,HDS_FIXED_FULL,SPKT_STRICT_NEXT,../spkt/summary.csv,../spkt/paired.csv
-SPKT-PRE,U_SPKT_PRE,bepkt,PROBLEM_TRANSITION,HDS_FIXED_FULL,SPKT_STRICT_NEXT,../spkt/summary.csv,../spkt/paired.csv
-SPKT-PRE,U_SPKT_PRE,csedm_s19,PROBLEM_TRANSITION,HDS_FIXED_FULL,SPKT_STRICT_NEXT,../spkt/summary.csv,../spkt/paired.csv
