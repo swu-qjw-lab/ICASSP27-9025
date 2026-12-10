@@ -1,0 +1,7 @@
+assignment,scope,config_id,n_seeds,hds_auc_mean_pct,hds_auc_sd_pp,eckt_published_auc_pct,descriptive_delta_vs_eckt_pp,n_test_students,n_targets,configuration_selection,comparison_basis
+A1,Overall,c00,5,73.85,0.29,76.53,-2.68,78,2337,validation_only; exploratory_after_prior_test_inspection,published_ECKT_reference; local_413_vs_published_410_students; exact_cohort_and_split_unmatched
+A2,Overall,c00,5,77.78,0.46,77.09,+0.69,68,2144,validation_only; exploratory_after_prior_test_inspection,published_ECKT_reference; local_413_vs_published_410_students; exact_cohort_and_split_unmatched
+A3,Overall,n008,5,79.01,0.37,80.47,-1.46,73,2328,validation_only; exploratory_after_prior_test_inspection,published_ECKT_reference; local_413_vs_published_410_students; exact_cohort_and_split_unmatched
+A4,Overall,c07,5,74.03,0.58,74.14,-0.11,63,1958,validation_only; exploratory_after_prior_test_inspection,published_ECKT_reference; local_413_vs_published_410_students; exact_cohort_and_split_unmatched
+A5,Overall,c21,5,78.60,0.83,79.53,-0.93,62,1744,validation_only; exploratory_after_prior_test_inspection,published_ECKT_reference; local_413_vs_published_410_students; exact_cohort_and_split_unmatched
+A1-A5,Equal-weight assignment macro average,per_assignment,5,76.65,0.17,77.55,-0.90,,,validation_only; exploratory_after_prior_test_inspection,published_ECKT_reference; local_413_vs_published_410_students; exact_cohort_and_split_unmatched

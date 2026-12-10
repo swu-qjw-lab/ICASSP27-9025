@@ -1,0 +1,7 @@
+comparison,dataset,scope,model_a,model_b,auc_a_pct,auc_b_pct,delta_auc_pp,ci95_low_pp,ci95_high_pp,p_raw,p_holm,seed_pairs,targets
+Released Coda module on Code-based DKT,Aizu Java,Overall,Code-based DKT + Coda,Code-based DKT,62.22,61.00,+1.22,0.53,2.04,0.00399,0.0160,5,22087
+Released Coda module on Code-based DKT,BePKT,Overall,Code-based DKT + Coda,Code-based DKT,61.53,60.81,+0.72,0.24,1.28,0.00488,0.0160,5,13196
+Released Coda module on Code-based DKT,CSEDM S19,Overall,Code-based DKT + Coda,Code-based DKT,76.05,75.90,+0.15,0.01,0.31,0.00184,0.0110,5,10704
+Released Coda module on HDS-PKT,Aizu Java,Overall,HDS-PKT + Coda,HDS-PKT,76.20,76.20,-0.01,-0.12,0.11,0.8811,0.8811,5,22087
+Released Coda module on HDS-PKT,BePKT,Overall,HDS-PKT + Coda,HDS-PKT,74.64,74.70,-0.05,-0.23,0.13,0.4138,0.8503,5,13196
+Released Coda module on HDS-PKT,CSEDM S19,Overall,HDS-PKT + Coda,HDS-PKT,80.54,80.60,-0.07,-0.24,0.08,0.1680,0.8398,5,10704

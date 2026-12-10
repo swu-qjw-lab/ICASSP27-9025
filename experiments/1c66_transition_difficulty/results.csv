@@ -1,0 +1,10 @@
+dataset,attempts_in_preceding_observed_episode,targets,students,correct_targets,hds_pkt_auc_pct,delta_vs_one_attempt_pp
+Aizu Java,1,4808,86,2963,73.00,
+Aizu Java,2-3,2569,86,1294,71.87,-1.13
+Aizu Java,4+,1529,86,664,69.67,-3.32
+BePKT,1,2416,78,1111,74.43,
+BePKT,2-3,1483,79,559,72.54,-1.89
+BePKT,4+,1009,79,301,69.64,-4.80
+CSEDM S19,1,1195,66,703,81.18,
+CSEDM S19,2-3,750,66,266,75.29,-5.89
+CSEDM S19,4+,911,64,193,76.78,-4.39

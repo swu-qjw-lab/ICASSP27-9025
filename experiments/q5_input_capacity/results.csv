@@ -1,0 +1,7 @@
+comparison,dataset,scope,model_a,model_b,auc_a_pct,auc_b_pct,delta_auc_pp,ci95_low_pp,ci95_high_pp,p_raw,p_holm,seed_pairs,targets,trainable_params_a,trainable_params_b
+GraphCodeBERT,Aizu Java,Overall,HDS-PKT,Single State,76.20,74.97,+1.24,0.86,1.65,0.00008,0.00048,5,22087,2920578,2921061
+GraphCodeBERT,BePKT,Overall,HDS-PKT,Single State,74.70,73.74,+0.96,0.50,1.42,0.00046,0.00232,5,13196,2621314,2621797
+GraphCodeBERT,CSEDM S19,Overall,HDS-PKT,Single State,80.60,79.90,+0.70,0.29,1.14,0.00064,0.00257,5,10704,2473154,2473637
+CodeBERT,Aizu Java,Overall,HDS-PKT,Single State,75.81,74.70,+1.11,0.74,1.47,2.03e-06,,5,22087,2920578,2921061
+CodeBERT,BePKT,Overall,HDS-PKT,Single State,73.12,70.11,+3.01,0.76,6.18,0.1281,,5,13196,2621314,2621797
+CodeBERT,CSEDM S19,Overall,HDS-PKT,Single State,79.70,75.74,+3.96,0.63,7.72,0.1308,,5,10704,2473154,2473637

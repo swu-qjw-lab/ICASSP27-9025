@@ -1,0 +1,3 @@
+comparison,dataset,scope,model_a,model_b,auc_a_pct,auc_b_pct,delta_auc_pp,ci95_low_pp,ci95_high_pp,p_raw,p_holm,seed_pairs,targets
+Table 2,CSEDM S19,Overall,HDS-PKT (paper Full),SPKT (Table 2 reproduction),80.68,80.56,+0.12,-1.01,1.22,0.6913,,5,10704
+Pre-submission comparison,CSEDM S19,Overall,HDS-PKT (paper Full),SPKT (pre-submission),80.68,77.49,+3.19,2.35,4.12,0.00005,0.00025,5,10704

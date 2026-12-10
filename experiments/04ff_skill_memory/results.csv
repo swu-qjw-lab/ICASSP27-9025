@@ -1,0 +1,5 @@
+comparison,dataset,scope,model_a,model_b,auc_a_pct,auc_b_pct,delta_auc_pp,ci95_low_pp,ci95_high_pp,p_raw,p_holm,seed_pairs,targets
+State design without memory,BePKT,Overall,HDS-PKT without memory,Single State without memory,74.67,73.48,+1.19,0.65,1.80,0.00016,0.00066,5,13196
+Effect of adding skill memory,BePKT,Overall,HDS-PKT with memory,HDS-PKT without memory,74.61,74.67,-0.06,-0.43,0.24,0.6772,1.0000,5,13196
+State design without memory,CSEDM S19,Overall,HDS-PKT without memory,Single State without memory,80.54,79.98,+0.56,0.16,0.98,0.00001,0.00007,5,10704
+Effect of adding skill memory,CSEDM S19,Overall,HDS-PKT with memory,HDS-PKT without memory,80.60,80.54,+0.06,-0.26,0.38,0.5050,1.0000,5,10704

@@ -1,0 +1,13 @@
+dataset,split_seed,scope,n_seeds,auc_mean_pct,auc_sd_pp,descriptive_delta_vs42_pp,n_test_students,n_targets,comparison_basis
+Aizu Java,42,Overall,5,76.20,0.08,0.00,86,22087,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+Aizu Java,2026,Overall,5,76.07,0.24,-0.13,86,21158,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+Aizu Java,2027,Overall,5,77.68,0.07,+1.48,86,24028,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+Aizu Java,2028,Overall,5,76.79,0.15,+0.58,86,19839,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+BePKT,42,Overall,5,74.70,0.17,0.00,84,13196,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+BePKT,2026,Overall,5,74.94,0.17,+0.25,84,15932,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+BePKT,2027,Overall,5,74.62,0.13,-0.08,84,14415,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+BePKT,2028,Overall,5,74.87,0.19,+0.18,84,10024,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+CSEDM S19,42,Overall,5,80.60,0.08,0.00,66,10704,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+CSEDM S19,2026,Overall,5,80.27,0.09,-0.33,66,10500,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+CSEDM S19,2027,Overall,5,78.83,0.11,-1.77,66,11138,fixed_HDS_configuration; different_test_students; descriptive_not_paired
+CSEDM S19,2028,Overall,5,79.58,0.13,-1.02,66,12451,fixed_HDS_configuration; different_test_students; descriptive_not_paired
